@@ -50,7 +50,7 @@ app.post("/add-pet", async (request, response) => {
 
 })
 
-app.get("/view-pet", async (request, response) => {
+app.post("/view-pet", async (request, response) => {
 
     const Pets = await Pet.find()
 
